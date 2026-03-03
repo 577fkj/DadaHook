@@ -1,0 +1,9 @@
+Package: com.fkj.jdhook
+Name: jdhook
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Hide watermark
+Maintainer: fkj
+Author: fkj
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
